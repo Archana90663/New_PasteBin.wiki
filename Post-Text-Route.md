@@ -10,6 +10,7 @@ POST /api/submitText
 request format JSON:-
 ```
 {
+    "title": string,
     "body": string
 }
 ````
@@ -17,6 +18,7 @@ request format JSON:-
 sample request:-
 ```
 {
+    "title": "ttt",
     "body": "adsf"
 }
 ```

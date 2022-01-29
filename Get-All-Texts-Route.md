@@ -1,0 +1,38 @@
+Description:-
+A route to get a list of all routes
+
+route:-
+```
+GET /api/allTexts
+```
+Response Types
+```
+type TextListing struct {
+	id        string,
+	title     string,
+	created_at datetime
+}
+```
+```
+type AllTextsResponse struct {
+	texts []TextListing
+}
+```
+
+Sample Response:-
+```
+{
+    "texts": [
+        {
+            "id": "cdcb85b5-43e3-40cf-a739-e3c3eb0b7b7e",
+            "title": "aa",
+            "created_at": "2022-01-27T18:41:19.535736-05:00"
+        },
+        {
+            "id": "4d7162ab-f353-40ac-a67a-9d538ee5389b",
+            "title": "ww",
+            "created_at": "2022-01-27T20:32:33.171927-05:00"
+        }
+    ]
+}
+```

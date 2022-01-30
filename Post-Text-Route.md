@@ -25,7 +25,17 @@ sample request:-
 
 Success Response:-
 returns `201 created`
-
+```
+{
+    "id": string
+}
+```
+Sample Response:-
+```
+{
+    "id": "2039354c-4445-407e-9c03-742e23cecddf"
+}
+```
 Bad request response:-
 returns `400 Bad Request`
 ```

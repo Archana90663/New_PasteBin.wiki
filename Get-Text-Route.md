@@ -48,6 +48,13 @@ Sample Responses:
     "expire_at": null
 }
 ```
+Expired Text Response:-
+returns `410 Gone`
+```
+{
+    "error": string
+}
+```
 Not Found Response:-
 returns `404 Not Found`
 ```

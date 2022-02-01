@@ -11,18 +11,25 @@ request format JSON:-
 ```
 {
     "title": string,
-    "body": string
+    "body": string,
+    "expire_at": datetime //Optional
 }
 ````
 
-sample request:-
+sample requests:-
 ```
 {
     "title": "ttt",
     "body": "adsf"
 }
 ```
-
+```
+{
+    "title": "dd",
+    "body": "dd",
+    "expire_at": "2022-01-31T21:23:21.184827-05:00"
+}
+```
 Success Response:-
 returns `201 created`
 ```

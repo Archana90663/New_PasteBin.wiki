@@ -29,8 +29,16 @@ sample requests:-
     "body": "dd",
     "expire_at": "2022-01-31T21:23:21.184827-05:00"
 }
+
 ```
+Constraints:-
+
+- The title cannot be more than 260 characters.
+- The body cannot be more than 10,000 characters.
+- The expire_at date of a text cannot be before the current time.
+
 Success Response:-
+
 returns `201 created`
 ```
 {
@@ -52,4 +60,5 @@ returns `400 Bad Request`
 ```
 
 Server error response:-
+
 return `500 Internal Server Error`

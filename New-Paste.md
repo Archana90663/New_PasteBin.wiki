@@ -6,4 +6,4 @@ The new paste page is intended to allow a user to make a new page. A user can ty
 A user can then select the date they wish their post expires and they can lastly submit the paste. The user will then be redirected to a page that contains the paste they created. This paste will also be viewable from the home page.
 
 ### Below is a brief demo of the pasting process page
-![Paste Video Demo](https://i.imgur.com/D1IjCFM.gif)
+[Paste Video Demo](https://imgur.com/D1IjCFM)

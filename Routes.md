@@ -1,3 +1,5 @@
+## What are the Routes
+The following are the routes used to connect the back-end with the front-end through APIs.
 * [Post Text](https://github.com/Archana90663/New_PasteBin/wiki/Post-Text-Route)
 * [Get Text](https://github.com/Archana90663/New_PasteBin/wiki/Get-Text-Route)
 * [Get All Texts](https://github.com/Archana90663/New_PasteBin/wiki/Get-All-Texts-Route)

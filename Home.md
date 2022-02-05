@@ -53,15 +53,15 @@ Simply click the `new paste` button on the navbar, and fill the form.
 
 gif-here
 
->*Constraints for pastes*:-
-The title must not be empty.
-The title must not be more than 260 charscters
-The body must not be empty
-The body must not be more that 10,00 characters
-The expiry date is optional.
-The expiry must not be before the current time.
-### How to add expiry to paste
-While creating the paste, there is a a filed where you can select the expiry.
+>*Constraints for pastes*:-<br/>
+The title must not be empty.<br/>
+The title must not be more than 260 charscters<br/>
+The body must not be empty<br/>
+The body must not be more that 10,00 characters<br/>
+The expiry date is optional.<br/>
+The expiry must not be before the current time.<br/>
+### How to add expiry to paste<br/>
+While creating the paste, there is a DateTime field where you can select the expiry.<br/>
 
 gif-here
 
@@ -80,10 +80,10 @@ gif-here
 ## How to build the app
 If your target machine is not supported by the executable in the releases section, first you will have to build the app.
 First make sure you have all the requirements installed.
->Requirements:-
-NodeJs
-@angular/cli
-Golang
+>Requirements:-<br/>
+NodeJs<br/>
+@angular/cli<br/>
+Golang<br/>
 
 To build the app open your terminal and run the following
 ```
@@ -100,10 +100,10 @@ The homepage of the app will be at `localhost:8080/`
 ### Run the app without building
 If you want run the app without building (useful in development process), do the following.
 First make sure you have all the requirements installed.
->Requirements:-
-NodeJs
-@angular/cli
-Golang
+>Requirements:-<br/>
+NodeJs<br/>
+@angular/cli<br/>
+Golang<br/>
 
 The execute the following commands in terminal(one time setup)
 ```
@@ -115,7 +115,7 @@ Finally to run the app, execute
 make run
 ```
 This will host the front end on port `4200`. The homepage will be at `localhost:4200`.
-The backend will run parralely on the port `8080`
+The backend will run parallely on the port `8080`
 
 ## Back-End
 Refer [this](https://github.com/Archana90663/New_PasteBin/wiki/Routes) for the API documentation

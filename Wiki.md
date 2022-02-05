@@ -2,6 +2,19 @@
 
 The current PasteBin has gotten too bulky and doesn't have any searching capabilities. Pastebin 2.0 is a less clunky (minimalistic) version.
 
+## Collaborators
+[Archana Dhyani](https://github.com/Archana90663)
+
+[Blas Kojusner](https://github.com/bkojusner)
+
+[Param Gupta](https://github.com/paramgupta107)
+
+[Sudhanshu Tarale](https://github.com/SudhanshuTarale)
+
+
+
+
+
 ## Index
 - [Features](#Features)
 - [How to use](#Exploring-the-repository-of-pastes)

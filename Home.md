@@ -40,18 +40,18 @@ The home page contains a repository of all pastes there to explore.
 The latest pastes are within cards. 
 The cards each contain the `user` who made the paste, their `@`, and other metadata such as when the paste was `created` and when it will `expire`, as well as the title and preview of the content of the paste itself. 
 
-gif-here
+![](https://i.imgur.com/SImOcne.gif)
 
 ## Open a paste
 A user can interact with each of the previewed pastes by clicking on the `READ` button within each of the cards to open the paste. 
 
-gif-here
+![](https://i.imgur.com/KAvN5bm.gif)
 
 ## Create a paste
 
 Simply click the `new paste` button on the navbar, and fill the form.
 
-gif-here
+![](https://i.imgur.com/ArnBlJA.gif)
 
 >*Constraints for pastes*:-<br/>
 The title must not be empty.<br/>
@@ -63,19 +63,19 @@ The expiry must not be before the current time.<br/>
 ### How to add expiry to paste<br/>
 While creating the paste, there is a DateTime field where you can select the expiry.<br/>
 
-gif-here
+![](https://i.imgur.com/7es49O7.gif)
 
 
 ## How to share the created paste
 Once the paste is created you will be redirected to the page of that particular text, where you simply copy the link and share it.
 
-gif-here
+![](https://i.imgur.com/Z8T9jDz.gif)
 
 You can also share a paste you open from the homepage in a similar way.
 ## What if you try to open an expired paste link
 If you try to open the link of an expired paste, it will display an error message showing the paste has expired.
 
-gif-here
+![](https://i.imgur.com/iQwPj6L.gif)
 
 ## How to build the app
 If your target machine is not supported by the executable in the releases section, first you will have to build the app.

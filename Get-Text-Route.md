@@ -26,7 +26,8 @@ Response:
     "id": string,
     "body": string,
     "title": string,
-    "created_at": datetime
+    "created_at": datetime,
+    "tag": "public" | "private" | "unlisted"
 }
 ```
 Sample Responses:
@@ -36,7 +37,8 @@ Sample Responses:
     "body": "adsf",
     "title": "",
     "created_at": "2022-01-27T18:41:19.535736-05:00",
-    "expire_at": "2022-01-27T18:41:19.535736-05:00"
+    "expire_at": "2022-01-27T18:41:19.535736-05:00",
+    "tag": "public"
 }
 ```
 ```
@@ -45,7 +47,8 @@ Sample Responses:
     "body": "adsf",
     "title": "",
     "created_at": "2022-01-27T18:41:19.535736-05:00",
-    "expire_at": null
+    "expire_at": null,
+    "tag": ""
 }
 ```
 Expired Text Response:-

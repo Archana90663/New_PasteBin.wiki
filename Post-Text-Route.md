@@ -12,7 +12,8 @@ request format JSON:-
 {
     "title": string,
     "body": string,
-    "expire_at": datetime //Optional
+    "expire_at": datetime //Optional,
+    "tag": "public" | "private" | "unlisted" //Optional and defualted to public
 }
 ````
 
@@ -21,6 +22,7 @@ sample requests:-
 {
     "title": "ttt",
     "body": "adsf"
+    "tag": "public"
 }
 ```
 ```

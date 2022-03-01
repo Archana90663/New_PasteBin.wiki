@@ -1,6 +1,7 @@
 description:-
 
 A route to verify a google sign-in token.
+For testing, while running the backend, open `localhost:8080/test.html`. Login into this page and use the token provided to test the request.
 
 route:-
 ```

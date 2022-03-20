@@ -5,7 +5,7 @@ For testing, while running the backend, open `localhost:8080/test.html`. Login i
 
 route:-
 ```
-POST /api/getUserInfo
+POST /api/verifyToken
 ```
 
 request format JSON:-

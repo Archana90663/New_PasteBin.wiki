@@ -4,4 +4,4 @@ The following are the routes used to connect the back-end with the front-end thr
 * [Get Text](https://github.com/Archana90663/New_PasteBin/wiki/Get-Text-Route)
 * [Get All Texts](https://github.com/Archana90663/New_PasteBin/wiki/Get-All-Texts-Route)
 * [Verify Token](https://github.com/Archana90663/New_PasteBin/wiki/Verify-Token-Route)
-* [Login](https://github.com/Archana90663/New_PasteBin/wiki/Verify-Token-Route)
+* [Login](https://github.com/Archana90663/New_PasteBin/wiki/Login-route)

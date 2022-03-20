@@ -39,9 +39,11 @@ Sample Response:-
 }
 ```
 Unable to verify response:-
+
 returns `401 Unauthorized`
 
 Bad request response:-
+
 returns `400 Bad Request`
 ```
 {

@@ -74,6 +74,15 @@ returns `404 Not Found`
     "error": string
 }
 ```
+Unauthorized access to private paste response:-
+
+returns `401 Unauthorized`
+```
+{
+    "error": string
+}
+```
+
 Bad request response:-
 returns `400 Bad Request`
 ```

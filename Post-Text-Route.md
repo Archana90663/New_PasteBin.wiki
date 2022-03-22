@@ -38,6 +38,7 @@ Constraints:-
 - The title cannot be more than 260 characters.
 - The body cannot be more than 10,000 characters.
 - The expire_at date of a text cannot be before the current time.
+- Private paste can be only created while logged in.
 
 Success Response:-
 

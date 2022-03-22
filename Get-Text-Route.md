@@ -27,6 +27,7 @@ Response:
     "body": string,
     "title": string,
     "created_at": datetime,
+    "TextLength": int,
     "tag": "public" | "private" | "unlisted"
 }
 ```
@@ -38,6 +39,7 @@ Sample Responses:
     "title": "",
     "created_at": "2022-01-27T18:41:19.535736-05:00",
     "expire_at": "2022-01-27T18:41:19.535736-05:00",
+    "TextLength": 4,
     "tag": "public"
 }
 ```
@@ -48,6 +50,7 @@ Sample Responses:
     "title": "",
     "created_at": "2022-01-27T18:41:19.535736-05:00",
     "expire_at": null,
+    "TextLength": 4,
     "tag": ""
 }
 ```

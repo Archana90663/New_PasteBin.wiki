@@ -9,3 +9,4 @@ The following are the routes used to connect the back-end with the front-end thr
 * [Logout](https://github.com/Archana90663/New_PasteBin/wiki/Logout-Route)
 * [Signup](https://github.com/Archana90663/New_PasteBin/wiki/Signup-Route)
 * [Verify Login](https://github.com/Archana90663/New_PasteBin/wiki/Verify-Login-Route)
+* [Get All User Texts](https://github.com/Archana90663/New_PasteBin/wiki/Get-All-User-Texts-Route)

@@ -1,5 +1,5 @@
 Description:-
-A route to get a list of all routes
+A route to get a list of all texts
 
 route:-
 ```

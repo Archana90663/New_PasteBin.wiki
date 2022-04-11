@@ -37,15 +37,6 @@ returns `400 Bad Request`
 }
 ```
 
-User does not exist response:-
-
-return `404 Not Found`
-```
-{
-    "error": string
-}
-```
-
 Could not verify token response:-
 
 return `401 Unauthorized`

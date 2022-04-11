@@ -25,7 +25,6 @@ Response:
 {
     "id": string,
     "userID": string,
-    "handle": string,
     "body": string,
     "title": string,
     "created_at": datetime,
@@ -38,7 +37,6 @@ Sample Responses:
 {
     "id": "cdcb85b5-43e3-40cf-a739-e3c3eb0b7b7e",
     "userID": "101279789672677380918",
-    "handle": "ab",
     "body": "adsf",
     "title": "",
     "created_at": "2022-01-27T18:41:19.535736-05:00",
@@ -51,7 +49,6 @@ Sample Responses:
 {
     "id": "cdcb85b5-43e3-40cf-a739-e3c3eb0b7b7e",
     "userID": "",
-    "handle": "",
     "body": "adsf",
     "title": "",
     "created_at": "2022-01-27T18:41:19.535736-05:00",

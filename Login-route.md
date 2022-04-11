@@ -36,6 +36,24 @@ returns `400 Bad Request`
     "error": string
 }
 ```
+
+User does not exist response:-
+
+return `404 Not Found`
+```
+{
+    "error": string
+}
+```
+
+Could not verify token response:-
+
+return `401 Unauthorized`
+```
+{
+    "error": string
+}
+```
 Session not created error response:-
 
 returns `409 Conflict`

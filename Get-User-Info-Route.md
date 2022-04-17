@@ -12,16 +12,20 @@ Response:
 ```
 {
     "id": string,
+    "name": string,
     "email": string,
-    "handle": string
+    "picture": string,
+    "sub": string,
 }
 ```
 Sample Responses:
 ```
 {
     "id": "101279230808345737938",
-    "email": "test@tt.t",
-    "handle": "aa"
+    "name": "Param gupta",
+    "email": "param.gupta107@gmail.com",
+    "picture": "https://lh3.googleusercontent.com/a/AATXAJzvU57U5dVdud5eFmNcDitXNInbYiOnEY9cnhE2=s96-c",
+    "sub": "101279230808345737938"
 }
 ```
 Not logged in response:-

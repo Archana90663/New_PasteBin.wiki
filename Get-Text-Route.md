@@ -33,7 +33,10 @@ Response:
     "created_at": datetime,
     "TextLength": int,
     "tag": "public" | "private" | "unlisted"
-    "language": language
+    "language": language,
+    "name": string,
+    "email": string,
+    "picture": string
 }
 ```
 Sample Responses:
@@ -48,6 +51,9 @@ Sample Responses:
     "TextLength": 4,
     "tag": "public",
     "language": "c"
+    "name": "Param gupta",
+    "email": "param.gupta107@gmail.com",
+    "picture": "https://lh3.googleusercontent.com/a/AATXAJzvU57U5dVdud5eFmNcDitXNInbYiOnEY9cnhE2=s96-c"
 }
 ```
 ```
@@ -60,7 +66,10 @@ Sample Responses:
     "expire_at": null,
     "TextLength": 4,
     "tag": "",
-    "language": ""
+    "language": "",
+    "name": "",
+    "email": "",
+    "picture": ""
 }
 ```
 Expired Text Response:-

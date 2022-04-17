@@ -13,7 +13,10 @@ type TextListing struct {
 	title     string,
 	created_at datetime,
 	expire_at  datetime,
-	body string
+	body       string,
+	name:      string,
+	email:     string,
+	picture:   string,
 }
 ```
 ```
@@ -27,20 +30,26 @@ Sample Response:-
 {
     "texts": [
         {
-            "id": "cdcb85b5-43e3-40cf-a739-e3c3eb0b7b7e",
-            "title": "aa",
-            "userID": "101279789672677380918",
-            "created_at": "2022-01-27T18:41:19.535736-05:00",
-            "expire_at": "2022-03-27T18:41:19.535736-05:00",
-            "body": "dfdf"
+            "id": "7187e8fa-51b9-4f39-b8d2-bd919286b1e0",
+            "userID": "",
+            "title": "aaa",
+            "created_at": "2022-04-17T09:44:55.524061Z",
+            "expire_at": null,
+            "body": "adsf",
+            "name": "",
+            "email": "",
+            "picture": ""
         },
         {
-            "id": "4d7162ab-f353-40ac-a67a-9d538ee5389b",
-            "userID": "",
-            "title": "ww",
-            "created_at": "2022-01-27T20:32:33.171927-05:00",
+            "id": "69da2526-ee96-436a-89ad-05fa9f628461",
+            "userID": "101279230808345737938",
+            "title": "aaa",
+            "created_at": "2022-04-17T09:31:05.170761Z",
             "expire_at": null,
-            "body": "dfdf"
+            "body": "adsf",
+            "name": "Param gupta",
+            "email": "param.gupta107@gmail.com",
+            "picture": "https://lh3.googleusercontent.com/a/AATXAJzvU57U5dVdud5eFmNcDitXNInbYiOnEY9cnhE2=s96-c"
         }
     ]
 }

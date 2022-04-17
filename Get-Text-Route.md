@@ -20,6 +20,9 @@ sample request:-
     "id": "cdcb85b5-43e3-40cf-a739-e3c3eb0b7b7e"
 }
 ```
+language = ['','abap', 'aes', 'apex', 'azcli', 'bat', 'bicep', 'c', 'cameligo', 'clojure', 'coffeescript', 'cpp', 'csharp', 'csp', 'css', 'dart', 'dockerfile', 'ecl', 'elixir', 'flow9', 'freemarker2', 'freemarker2.tag-angle.interpolation-bracket', 'freemarker2.tag-angle.interpolation-dollar', 'freemarker2.tag-auto.interpolation-bracket', 'freemarker2.tag-auto.interpolation-dollar', 'freemarker2.tag-bracket.interpolation-bracket', 'freemarker2.tag-bracket.interpolation-dollar', 'fsharp', 'go', 'graphql', 'handlebars', 'hcl', 'html', 'ini', 'java', 'javascript', 'json', 'julia', 'kotlin', 'less', 'lexon', 'liquid', 'lua', 'm3', 'markdown', 'mips', 'msdax', 'mysql', 'objective-c', 'pascal', 'pascaligo', 'perl', 'pgsql', 'php', 'pla', 'plaintext', 'postiats', 'powerquery', 'powershell', 'proto', 'pug', 'python', 'qsharp', 'r', 'razor', 'redis', 'redshift', 'restructuredtext', 'ruby', 'rust', 'sb', 'scala', 'scheme', 'scss', 'shell', 'sol', 'sparql', 'sql', 'st', 'swift', 'systemverilog', 'tcl', 'twig', 'typescript', 'vb', 'verilog', 'xml', 'yaml']
+```
+```
 Response:
 ```
 {
@@ -30,6 +33,7 @@ Response:
     "created_at": datetime,
     "TextLength": int,
     "tag": "public" | "private" | "unlisted"
+    "language": language
 }
 ```
 Sample Responses:
@@ -42,7 +46,8 @@ Sample Responses:
     "created_at": "2022-01-27T18:41:19.535736-05:00",
     "expire_at": "2022-01-27T18:41:19.535736-05:00",
     "TextLength": 4,
-    "tag": "public"
+    "tag": "public",
+    "language": "c"
 }
 ```
 ```
@@ -54,7 +59,8 @@ Sample Responses:
     "created_at": "2022-01-27T18:41:19.535736-05:00",
     "expire_at": null,
     "TextLength": 4,
-    "tag": ""
+    "tag": "",
+    "language": ""
 }
 ```
 Expired Text Response:-

@@ -29,13 +29,21 @@ Success Response:-
 returns `200 OK`
 ```
 {
-    "id": string
+    "id": string,
+    "name": string,
+    "email": string,
+    "picture": string,
+    "sub": string,
 }
 ```
 Sample Response:-
 ```
 {
-    "id": "101279230808345737938"
+    "id": "101279230808345737938",
+    "name": "Param gupta",
+    "email": "param.gupta107@gmail.com",
+    "picture": "https://lh3.googleusercontent.com/a/AATXAJzvU57U5dVdud5eFmNcDitXNInbYiOnEY9cnhE2=s96-c",
+    "sub": "101279230808345737938"
 }
 ```
 Unable to verify response:-

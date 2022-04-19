@@ -13,12 +13,14 @@ Response Types
 ```
 type TextListing struct {
 	id        string,
-        userID    string",
-        handle    string,
+        userID    string,
 	title     string,
 	created_at datetime,
 	expire_at  datetime,
-	body string
+	body       string,
+	name:      string,
+	email:     string,
+	picture:   string,
 }
 ```
 ```
@@ -38,7 +40,10 @@ Sample Response:-
             "handle": "ab",
             "created_at": "2022-01-27T18:41:19.535736-05:00",
             "expire_at": "2022-03-27T18:41:19.535736-05:00",
-            "body": "dfdf"
+            "body": "dfdf",
+            "name": "Param gupta",
+            "email": "param.gupta107@gmail.com",
+            "picture": "https://lh3.googleusercontent.com/a/AATXAJzvU57U5dVdud5eFmNcDitXNInbYiOnEY9cnhE2=s96-c"
         },
         {
             "id": "4d7162ab-f353-40ac-a67a-9d538ee5389b",
@@ -47,7 +52,10 @@ Sample Response:-
             "title": "ww",
             "created_at": "2022-01-27T20:32:33.171927-05:00",
             "expire_at": null,
-            "body": "dfdf"
+            "body": "dfdf",
+            "name": "Param gupta",
+            "email": "param.gupta107@gmail.com",
+            "picture": "https://lh3.googleusercontent.com/a/AATXAJzvU57U5dVdud5eFmNcDitXNInbYiOnEY9cnhE2=s96-c"
         }
     ]
 }

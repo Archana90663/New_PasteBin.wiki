@@ -23,7 +23,7 @@ sample request:-
 ```
 
 Success Response:-
-return ```200 Ok```
+returns ```200 Ok```
 
 
 Bad request response:-
